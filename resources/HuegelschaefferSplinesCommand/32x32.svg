@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <title>Hügelschäffer Splines</title>
+  <desc>Gently asymmetric egg section with a slight lean and a teal spline control cage.</desc>
+  <path d="M14 3 L23 5 L29 17 L25 28 L10 30 L3 23 L5 12 Z"
+        fill="none" stroke="#32b5a0" stroke-width="1.6" stroke-dasharray="3 2"/>
+  <g fill="#32b5a0">
+    <circle cx="14" cy="3" r="2"/><circle cx="23" cy="5" r="2"/>
+    <circle cx="29" cy="17" r="2"/><circle cx="25" cy="28" r="2"/>
+    <circle cx="10" cy="30" r="2"/><circle cx="3" cy="23" r="2"/>
+    <circle cx="5" cy="12" r="2"/>
+  </g>
+  <path d="M18 6 C13 5 6 13 5 20 C4 26 10 29 16 28 C23 28 28 24 27 19 C26 13 22 7 18 6 Z"
+        fill="#d7d9da" stroke="#5d5d5d" stroke-width="1.7" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,11 @@
+{
+    "autodeskProduct": "Fusion360",
+    "type": "addin",
+    "id": "a9459553-cd15-4e74-b8ed-bdd89e022d2a",
+    "author": "Michael Reeg",
+    "description": "Create editable Hügelschäffer frame sections from sketch rails in Autodesk Fusion.",
+    "version": "0.1.0",
+    "runOnStartup": true,
+    "supportedOS": "windows|mac",
+    "editEnabled": true
+}

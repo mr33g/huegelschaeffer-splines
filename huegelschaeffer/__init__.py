@@ -1,0 +1,1 @@
+"""Hügelschäffer Splines command implementation."""
