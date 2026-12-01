@@ -1,4 +1,4 @@
-# Hügelschäffer Splines for Autodesk Fusion
+3# Hügelschäffer Splines for Autodesk Fusion
 
 Fusion add-in for creating editable frame sections from top, bottom, and
 middle sketch rails. Each regular section uses four cubic control-point
@@ -85,5 +85,4 @@ before testing changes, then check:
 
 The manifest and Solid/Surface Insert-panel lifecycle scaffolding are adapted
 from Michael Reeg's `airfoil-splines-for-fusion` (MIT; see `LICENSE`). The
-prototype credits `bluenote79/eggshaped_spans_for_fusion360` (MIT, 2024) for
-its command UI and rail/offset workflow; that attribution remains in the source.
+command UI and rail/offset workflow was adapted from `bluenote79/eggshaped_spans_for_fusion360` (MIT, 2024).
